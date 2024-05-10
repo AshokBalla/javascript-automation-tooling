@@ -1,0 +1,21 @@
+# Changelog
+
+- Initial framework bootstrap.
+- Improved support for assertion wrapper details.
+- Improved support for assertion wrapper details.
+- Improved support for assertion wrapper details.
+- Improved support for assertion wrapper details.
+- Improved support for assertion wrapper details.
+- Improved support for assertion wrapper details.
+- Improved support for assertion wrapper details.
+- Improved support for assertion wrapper details.
+- Improved support for assertion wrapper details.
+- Improved support for assertion wrapper details.
+- Improved support for assertion wrapper details.
+- Improved support for assertion wrapper details.
+- Improved support for assertion wrapper details.
+- Improved support for assertion wrapper details.
+- Improved support for assertion wrapper details.
+- Improved support for assertion wrapper details.
+- Improved support for assertion wrapper details.
+- Improved support for assertion wrapper details.
